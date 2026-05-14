@@ -1,0 +1,17 @@
+{
+  "alice": {
+    "pw_hash": "4KkUCxU0yPRODghHok3aIf7rinMnK6aMBYmLtlukzBs=",
+    "salt": "pCxwu0bUYCaw12x3yaTqa/galzAJu7VXFADBFBNhWJ8=",
+    "ed_pub_bytes": "vQuaMONHY7JjbvCbiAM1V0Qlwecnk1FTVs7IU0MFH+A="
+  },
+  "bob": {
+    "pw_hash": "sfQQrVeJvwFrQyNVSAvE8DxEDc/iDGh1/weeMEt1o4Y=",
+    "salt": "Xx2IQMbNskm4U+J2qTfEGlWjY0ePVK/U5Sk9zIodarM=",
+    "ed_pub_bytes": "XSeHpjRv9CeQTflS75AWxn7cHnYmE7XhW8RE8W41ANU="
+  },
+  "charlie": {
+    "pw_hash": "VGcY0mQqJb3LWT1JdK1nGI8OJovTJicHGH5nx/lPxfQ=",
+    "salt": "eParkYL9SVzm/2/TooMudaNOtxVU82oHhG+SsVhiSdA=",
+    "ed_pub_bytes": "J69aDOV5zI0XclQ9MQn9M0B8Sg8IwaY2pFGllm4P8Yc="
+  }
+}

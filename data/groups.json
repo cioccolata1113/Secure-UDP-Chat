@@ -1,0 +1,35 @@
+{
+  "67821e90784d13e5": {
+    "name": "AdvGroup_622868e0",
+    "owner": "owner_d4efd7a0",
+    "members": [
+      "owner_d4efd7a0"
+    ],
+    "salt": "OUUnBYRbd1m6fDd2jrdOONwHg4z9CMJn5UBLz13Sp2s="
+  },
+  "3800324da291b0ea": {
+    "name": "AdvGroup_51456553",
+    "owner": "owner_ea4abaa6",
+    "members": [
+      "owner_ea4abaa6",
+      "other_b2958b2b"
+    ],
+    "salt": "CdtP9PsE8CsT7VJ/76uymVhnF5j5pCoGtZfp5TiEfjY="
+  },
+  "3ed04d5f548b53b6": {
+    "name": "AdvGroup_5240bd56",
+    "owner": "other_4c3b4b16",
+    "members": [
+      "other_4c3b4b16"
+    ],
+    "salt": "q5WBJsYvLBP8H77LjXP4lHvBZLvbdCN6KPolhCITghg="
+  },
+  "7564ffcd50d8ceff": {
+    "name": "AdvGroup_20549f2c",
+    "owner": "other_2323266b",
+    "members": [
+      "other_2323266b"
+    ],
+    "salt": "1pn92ck1NqtHQTK05kpA5dK75iqcF3VeTJQ14ThzalQ="
+  }
+}
